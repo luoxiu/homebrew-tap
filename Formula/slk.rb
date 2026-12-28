@@ -2,28 +2,28 @@
 class Slk < Formula
   desc "Slack command-line tool for AI agents"
   homepage "https://github.com/luoxiu/slk"
-  version "0.64.1-agent.7"
+  version "0.65.0-agent.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/luoxiu/slk/releases/download/v0.64.1-agent.7/slk_0.64.1-agent.7_darwin_arm64.tar.gz"
-      sha256 "af9566c8b37d637561393a5389797b75cec153badddd56968439a82a9ca9b0ac"
+      url "https://github.com/luoxiu/slk/releases/download/v0.65.0-agent.1/slk_0.65.0-agent.1_darwin_arm64.tar.gz"
+      sha256 "f5860a15c2334bca87ada9d46b89b47bd48d86263f0d1efd03cf2be1e220dcda"
     end
     on_intel do
-      url "https://github.com/luoxiu/slk/releases/download/v0.64.1-agent.7/slk_0.64.1-agent.7_darwin_x86_64.tar.gz"
-      sha256 "119aab67882eebbe61585d7dc678e2e3babd2a1d120df4d4b3390dec069f960a"
+      url "https://github.com/luoxiu/slk/releases/download/v0.65.0-agent.1/slk_0.65.0-agent.1_darwin_x86_64.tar.gz"
+      sha256 "779bbedcdc551a383e4ec37ea46efb6bbe66b8bde4a0d68f8382d586d6b27bb7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/luoxiu/slk/releases/download/v0.64.1-agent.7/slk_0.64.1-agent.7_linux_arm64.tar.gz"
-      sha256 "a207c4f9824c16d25a4c23b4e9e5cdc2dcad9408f15e2a9bba30227f4394972c"
+      url "https://github.com/luoxiu/slk/releases/download/v0.65.0-agent.1/slk_0.65.0-agent.1_linux_arm64.tar.gz"
+      sha256 "e88ca7bbb12e659a1b644d0ff7a80f2c4f82f1e6899e45b096d1b84f0c6ff00b"
     end
     on_intel do
-      url "https://github.com/luoxiu/slk/releases/download/v0.64.1-agent.7/slk_0.64.1-agent.7_linux_x86_64.tar.gz"
-      sha256 "e503e68c1afc18c66967a892aaa79435d54b5b6abc6477650feb527c18eb7492"
+      url "https://github.com/luoxiu/slk/releases/download/v0.65.0-agent.1/slk_0.65.0-agent.1_linux_x86_64.tar.gz"
+      sha256 "7151e24268dc1904fa08d2a8e940156a68c818aa910c9ad728f2f250730fa63a"
     end
   end
 

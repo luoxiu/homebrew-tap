@@ -2,33 +2,34 @@
 class Slk < Formula
   desc "Slack command-line tool for AI agents"
   homepage "https://github.com/luoxiu/slk"
-  version "0.66.0-agent.2"
+  version "0.66.0-agent.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.2/slk_0.66.0-agent.2_darwin_arm64.tar.gz"
-      sha256 "22c52b9c152e632d8fa9f15816c5f77c7c7dfe4a9cf3e3369609956b6765e595"
+      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.3/slk_0.66.0-agent.3_darwin_arm64.tar.gz"
+      sha256 "4f195559bf772c8d3132d10a01e28de7a52e2fe12d806f0414c63725e74564d1"
     end
     on_intel do
-      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.2/slk_0.66.0-agent.2_darwin_x86_64.tar.gz"
-      sha256 "8ae9cdf8766cba9d713ef63d8aa77a7ac29a0f0b5a7a3e4989749bebb8a5d4ea"
+      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.3/slk_0.66.0-agent.3_darwin_x86_64.tar.gz"
+      sha256 "f916e013607a8a47cfd4a047fba2110bfa0f05be54f31f462199cada0ae3ec9f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.2/slk_0.66.0-agent.2_linux_arm64.tar.gz"
-      sha256 "bc86b8cff323d8a1de28d653790a8459a7c04a854ebba50670a47b18b2761416"
+      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.3/slk_0.66.0-agent.3_linux_arm64.tar.gz"
+      sha256 "382fdc2ab6b2e080bc1ba579bd4b634dc7274da025dcab92ebcefe91ef23487e"
     end
     on_intel do
-      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.2/slk_0.66.0-agent.2_linux_x86_64.tar.gz"
-      sha256 "20f4e549e929b6fa1a8df73392f7296fb238f3b84fcd6c3756b029eac2583032"
+      url "https://github.com/luoxiu/slk/releases/download/v0.66.0-agent.3/slk_0.66.0-agent.3_linux_x86_64.tar.gz"
+      sha256 "7b12c693f43f28a5dde804c10e5d4a7f4f0cc4902fd2d2d5ff8e786f8d228d7a"
     end
   end
 
   def install
     bin.install "slk"
+    prefix.install "THIRD_PARTY_NOTICES"
   end
 
   def caveats
